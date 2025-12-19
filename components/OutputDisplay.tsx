@@ -122,16 +122,16 @@ export default function OutputDisplay({
       </div>
 
       {/* Copy Button */}
-      <button
+      {/* <button
         onClick={copyToClipboard}
         className="w-full px-6 py-3 text-base font-semibold text-white bg-gradient-to-r from-blue-500 to-blue-600 rounded-lg hover:from-blue-600 hover:to-blue-700 transition-all shadow-md hover:shadow-lg"
       >
         📋 Copy to Clipboard (Excel Format)
-      </button>
+      </button> */}
 
-      <p className="text-xs text-slate-500 text-center">
+      {/* <p className="text-xs text-slate-500 text-center">
         คลิกเพื่อคัดลอกข้อมูลในรูปแบบที่พร้อมวางลงใน Excel/Google Sheets โดยตรง
-      </p>
+      </p> */}
     </div>
   );
 }
